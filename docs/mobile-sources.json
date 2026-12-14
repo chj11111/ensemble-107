@@ -1,0 +1,1318 @@
+[
+  {
+    "path": "champions/Ahri.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ahri.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "7bc5222510934154f974f88b8b7d7a4b7bd6d1a496cbfca7e983f61f28ef8ec8"
+  },
+  {
+    "path": "champions/AkaliKDA.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_akali_kda.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "dd571e3ca4d4de887efb4643f5193b99354e25ede1b1fec26843c537c8504ed3"
+  },
+  {
+    "path": "champions/AkaliTrueDamage.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_akali_td.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "f9a4fc2b831372dcda7c0816bf5e45707680176b2dbbc1002e868fc7c3ca1537"
+  },
+  {
+    "path": "champions/Alistar.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_alistar.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "05d0879491dfbddd9e85038d0ca8b1dfa81210aeec6f0a699f65f5467e165c42"
+  },
+  {
+    "path": "champions/Alune.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_alune.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "fa1c85555fb7baa32670f4f094ff92ba2e76110b7020edc6f281335e291d63ca"
+  },
+  {
+    "path": "champions/Amumu.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_amumu.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "993944cba4a1c82c4903963f3d0dc87935124ad1eae26c06ae5f96b1c32401f3"
+  },
+  {
+    "path": "champions/Annie.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_annie.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "8cab8ced21033babe1f9cc2b58195e20a97f4ef675d94b1e015086862b2b8797"
+  },
+  {
+    "path": "champions/Aphelios.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aphelios.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "f9335b7c0773b866e47af353815bc46b087ddece7342aa69f1341f452013dce8"
+  },
+  {
+    "path": "champions/Ashe.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ashe.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "a4e3bac474034fd8ee7506d4a8582eae47a68eaf7e8f4f27c4e00983843b8e1c"
+  },
+  {
+    "path": "champions/Aurora.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_aurora.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "009c2c86ba47ae7cf5c9d9de2c55bf55032314b696bc568047d506436c26a95c"
+  },
+  {
+    "path": "champions/Bard.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_bard.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "ef49465637f9eb0e128671f3842da77020013837a4b67b11b087b146e7a402cb"
+  },
+  {
+    "path": "champions/BaronNashor.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_baronnashor.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "40ce69a87e56c3ca1515448d4376f66a1b8d0156776c62d291b7067cf8d852e0"
+  },
+  {
+    "path": "champions/Braum.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_braum.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "1b20859da82929b38b99857d5ae7130853987995ffcb73dad4f7fabcc555f8cf"
+  },
+  {
+    "path": "champions/Briar.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_briar.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "888078a8e3f6b69af33a73ae866dc6a3d5f660dfb546c97701fb3a5021159d8a"
+  },
+  {
+    "path": "champions/Camille.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_camille.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "e756491f6e53e3aa1fd8c5c7e9d2ac1968cd2f43ce6f3c6f80eade6ba3984f6b"
+  },
+  {
+    "path": "champions/DrMundo.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_drmundo.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "7a4492b0ded87bf77ebbe4a87beeaf45d3e679df7509908bbcd9b92e70c2cd27"
+  },
+  {
+    "path": "champions/Draven.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_draven.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "6d93eb21e2a4c11fcb4dca9c0d311d2f79be36ea752c44f20310e33fb0d6c202"
+  },
+  {
+    "path": "champions/Ekko.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ekko.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "3f983e46136ce0a438ed6865d264487069dbabd3536eece78a0be131aed3a80f"
+  },
+  {
+    "path": "champions/Elise.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_elise.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "ff903180853e4fb1f649550c51803975abdea76a312f8b19d94ea4a95154270e"
+  },
+  {
+    "path": "champions/Evelynn.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_evelynn.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "d2196c30738c2057e7dbc594310d783d847b868d07d6ce210f6cdcc884b47a72"
+  },
+  {
+    "path": "champions/Ezreal.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ezreal.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "4d2c12c121f36a10de0530945cfde3dbe12ce806287d8b29f79f94996e8903ad"
+  },
+  {
+    "path": "champions/Galio.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_galio.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "e0174f7e1ae8a7a5855976cd0402d00f94fd06732e26ad103c5dab0514b81ae8"
+  },
+  {
+    "path": "champions/Garen.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_garen.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "f05efb7768b833e4143835c311318732481970a6b6f2d55a27ff180839e67dc0"
+  },
+  {
+    "path": "champions/Gnar.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_gnar.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "bcf3a8ffd8eb0fc32fb95ee929abeca308d60bbaa210dcf1f6ea93fa1e9aae7a"
+  },
+  {
+    "path": "champions/Gragas.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_gragas.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "e898025ecc1cb37cc6fc5832285c18ca63f3bbf54328039c2a5b6237a569b00c"
+  },
+  {
+    "path": "champions/Graves.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_graves.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "594483177a7db45f77b3519b97946869a4b5fbcd9d9677b352da333f92d6a136"
+  },
+  {
+    "path": "champions/Gwen.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_gwen.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "93fce05875bc309ba6a6b4dd978810b823f7f7e41fe295891648d97ccb4a4b65"
+  },
+  {
+    "path": "champions/Illaoi.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_illaoi.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "feb7a081b8f29be1f85a91753d1add28658076b0aefb4ae5a30cae3abb682386"
+  },
+  {
+    "path": "champions/Janna.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_janna.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "4c61542fad5000f6a9b27ffbf508e6223048fb6e7ce46cc92301de9e8ee869ea"
+  },
+  {
+    "path": "champions/Jax.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jax.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "05e7f33dbaa25a2ef86ed4a560ddb3926d39f72b7218d8c8214344f501dad33f"
+  },
+  {
+    "path": "champions/Jhin.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jhin.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "d3cce1db6c7b85d796621b4b581be836c5ebd1dac18beda13df30ea15bae2890"
+  },
+  {
+    "path": "champions/Jinx.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_jinx.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "371b840bdbc4260decf08182ea64cf28c31912040cc452a429f20cc6b4337922"
+  },
+  {
+    "path": "champions/KSante.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ksante.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "0aaf0538b03a00089f8b1404d802d363d857da5866d995766fa8bdc7a10ed9f1"
+  },
+  {
+    "path": "champions/Kaisa.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kaisa.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "1c38e401aadd4928d501c7c8f95d2d9c150974dfa971e93297b1424738fe342f"
+  },
+  {
+    "path": "champions/Karthus.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_karthus.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "f5b25b3b8d5a5cf98c2f0f530c04517cd5015a52bc028d899544d4447f262d23"
+  },
+  {
+    "path": "champions/Katarina.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_katarina.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "e5f3f530e28496ac76b0cf33b6cc6719fda0e75ee8f810ea7be09c80380e94d1"
+  },
+  {
+    "path": "champions/Kayle.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayle.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "2124e5e559d04a5d71278fc311f999890ff0d5527fca20109e171a7354ca495d"
+  },
+  {
+    "path": "champions/Kayn.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kayn.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "1fbe24ebba21a4432b59f2b260ef06efb3190f09cadeffc3ef348e0f978c3c5b"
+  },
+  {
+    "path": "champions/Kennen.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kennen.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "a584ada05bb72f402e311189b395b2a7e0df6ecf5c1d6b071d025c2bb4c4e25e"
+  },
+  {
+    "path": "champions/Kobuko.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_kobuko.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "d78b75a8111770f256d882f99cb61f37bbb687f93e1ab8b1f08649ec530a909d"
+  },
+  {
+    "path": "champions/LeeSin.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leesin.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "846546ab41af773732b57c41ebc7ddb991dce05bfa270ebb95f7b4d7e9904355"
+  },
+  {
+    "path": "champions/Leona.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_leona.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "e1af0717c95239ddcff6d9350d04dbb9763d1cc1a7e2f37f67c26778a1d69051"
+  },
+  {
+    "path": "champions/Lillia.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lillia.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "efbbec574b93b38e0de0b65efe43117fd4da25ba5e9bfc80160de64fa29295cd"
+  },
+  {
+    "path": "champions/Locke.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_locke.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "281c7d0d0f1ba06a057b7338993a7ad0e833a9f364dd769a7a979162a328846d"
+  },
+  {
+    "path": "champions/Lucian.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lucian.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "60852f243f625d8e730d01bb446cc524d1a884a9bace466b69a991d2ed1f1749"
+  },
+  {
+    "path": "champions/Lulu.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lulu.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "d11af46d9678a2794ce8ab74b3f0e9812bcbd923885b309a9739b855f60d103d"
+  },
+  {
+    "path": "champions/Lux.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_lux.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "06aecd78e831c49228383f65b71b3ff12ef9850e0d2c0a57f3079752b1f9f20d"
+  },
+  {
+    "path": "champions/Malzahar.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_malzahar.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "56d9d749122dad7adedcee3bf4655177ae92ac841706cfe615906a73acd9f080"
+  },
+  {
+    "path": "champions/Mel.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mel.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "ddc3466d0086c91daa40f3a99c510a8d9f4255c2651bf37d042c916fcf8b079b"
+  },
+  {
+    "path": "champions/MissFortune.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_missfortune.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "06fac160f5b59a0fe8fc5712c9d27a4c6a9f4612bdb4f651f4bb37aa714d1039"
+  },
+  {
+    "path": "champions/Mordekaiser.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_mordekaiser.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "13ac4595158dbafc290f1214e0c5a292cc87ce567c03068a9ac507cdbafe8dae"
+  },
+  {
+    "path": "champions/Nasus.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nasus.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "b07e7465b5f0403e877ffdc861b39b2ac6897f352077d758fe5bb9d617013b2c"
+  },
+  {
+    "path": "champions/Neeko.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_neeko.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "4c98041712cf415db11ea370187e58b0d907332621a9e373ef5f984d79715c7a"
+  },
+  {
+    "path": "champions/Nidalee.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nidalee.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "f3a02a5537a51960692d6f175b169e5e6ed7e8f83186a758b85a402e1d68a17a"
+  },
+  {
+    "path": "champions/Nunu.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_nunu.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "1ba6664f8a55fa4d0156e5c5176c2b7c1047cef4ee1dcea8fe43ad344f0582a2"
+  },
+  {
+    "path": "champions/Olaf.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_olaf.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "2413d3d13fc84d08c233f5eea2b47bdf5723a3a11cd3558af0919e85e3f5ebc2"
+  },
+  {
+    "path": "champions/Pyke.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_pyke.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "619a6c4c1bce3dcb1dbf77db2806a6284b0e50a32dee9668dca7a6caf1262a1b"
+  },
+  {
+    "path": "champions/Qiyana.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_qiyana.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "a99d934ab0c84d717d32dc9117e596437ccf21edb1d8ce2aba2635d391122191"
+  },
+  {
+    "path": "champions/Rakan.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_rakan.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "b3f57cf1e193da57be7c1ed69566ce912c472a5eb383fbd028771b76a4c471fc"
+  },
+  {
+    "path": "champions/Rell.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_rell.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "d4eba1e8905a1ab3f4606d5910cac27e7960820ffba2cc5635f53699fc67925e"
+  },
+  {
+    "path": "champions/RenataGlasc.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renata.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "9458020913c648f7af02dc6d926af5bfa2e0da7814a788e27d8d92eb95eca01a"
+  },
+  {
+    "path": "champions/Renekton.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_renekton.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "8f1060275e7767d5ffd94543a4e153fea7dd28a4f0ff5e8e2846b88dbc41cefa"
+  },
+  {
+    "path": "champions/Samira.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_samira.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "dd4b7a52b6c6aa806499bb99d77cb09ba01e84ea0d5f02602ba809da95f5b7c7"
+  },
+  {
+    "path": "champions/Senna.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_senna.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "4b6ce0777fea9c21f8f00533cab5eff13becce637c73f2afae0c24768420afc4"
+  },
+  {
+    "path": "champions/SeraphineIndie.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_seraphine.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "565b491756ca4db761dedd404ad273945af7d5e024d0ae70300c0a720484cef3"
+  },
+  {
+    "path": "champions/Sett.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_sett.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "8a151badffb375807001f90c7e6f1ab7380465a9dfbb630965aa155765c70ae5"
+  },
+  {
+    "path": "champions/Shyvana.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_shyvana.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "2924573d3fd4b3a80ec5e4d9726dc849cc2d19649a830d51a965baad47755131"
+  },
+  {
+    "path": "champions/Smeech.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_smeech.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "32bb0065597c828878706cf93dbfe5b68078112a678578acb5638b7a055fb771"
+  },
+  {
+    "path": "champions/Sona.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_sona.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "1bbf53a7e783d91f7290122657b8bacadfe864d6299abfa3821ae36114b3b322"
+  },
+  {
+    "path": "champions/Swain.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_swain.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "dcecc6ffc236ad90b53a0a332367d3da278e8f7b5fb195462d04a99605ebed94"
+  },
+  {
+    "path": "champions/Syndra.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_syndra.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "fb0b85091d2911a8bc1088c095b236584fed51557e68488442f25f18a63d258a"
+  },
+  {
+    "path": "champions/Taliyah.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_taliyah.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "9dfd6850c7097fc73270466b069d348c1242c61e77dcd79a9e0a1344beb81219"
+  },
+  {
+    "path": "champions/Taric.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_taric.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "b9c4a1d3956523ceeca24b2e3def8bffdd9ca65fc97f8e6085f20d0766e61cbe"
+  },
+  {
+    "path": "champions/Teemo.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_teemo.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "0fc1948e13b837350c85a86ddbbb0b0dd318f6f35646fef63bca841377d888cc"
+  },
+  {
+    "path": "champions/Thresh.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_thresh.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "84cd10703c12c0313546c43f2dc228c7073bb1ab7c4e22c62efd137b34005544"
+  },
+  {
+    "path": "champions/Tibbers.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_tibbers.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "3a38f4a7385757f01a1f00eb88e63bf39714eaae06e4dfe9fcebc9d8276c5414"
+  },
+  {
+    "path": "champions/Tristana.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_tristana.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "6dad009c394aa5c6d4fcad685f33d154e2cd2d7a37ad8e50f43018bec5d76c3a"
+  },
+  {
+    "path": "champions/TwistedFate.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_twistedfate.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "ee808980c83059c62d871d0149519ee5a71eb4a45d14d91139b925a9ee5c6de4"
+  },
+  {
+    "path": "champions/Varus.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_varus.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "8f5010f551a225b427f330fe1dd946d0939a49ce98199bcc80b30ba0bafc9dfd"
+  },
+  {
+    "path": "champions/Vayne.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_vayne.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "31532dd4b31a19d01c47091e8bec4785c0d6cb6f92a459fa159242facdbc904a"
+  },
+  {
+    "path": "champions/Vi.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_vi.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "852d631ca5961c8bd6bf3f3ee943e10915454af27dfd5161af7b5b662e79117a"
+  },
+  {
+    "path": "champions/Viego.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_viego.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "8dd6aa0ade828b65b636dd381f2ff3f133104c7498d1460edad24670ac570546"
+  },
+  {
+    "path": "champions/Vladimir.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_vladimir.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "a0899a5534d5c844c3a402237adda8861d1fd477b8168d03fa11c9e3e6beb8ee"
+  },
+  {
+    "path": "champions/Wukong.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_wukong.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "f596c1a85331325274770847937d06467c4bf1a241ad6d0e9e6ce4f43f455adb"
+  },
+  {
+    "path": "champions/Xayah.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_xayah.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "ba88cb74b2d92b2bbc08471414729d63a39a06aba1c25d1753bd60dec7c7f687"
+  },
+  {
+    "path": "champions/Yasuo.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yasuo.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "48fcd1fecc26d82ab7f0385566585e8e93a87ff53d06ba51b92c750eaabf125d"
+  },
+  {
+    "path": "champions/Yone.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yone.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "211d335d637ff172215a0fa9c34071919e905e52471a29479dcd581b1e61a139"
+  },
+  {
+    "path": "champions/Yorick.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yorick.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "2db03727b577933071d710421f27cee9f20cb5e5749c94eb90f59efa6189b553"
+  },
+  {
+    "path": "champions/Yunara.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yunara.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "6aad7b813fc602e2fd0c7becfd15f305af0943d9b11b339d0e8665e46163e4e6"
+  },
+  {
+    "path": "champions/Yuumi.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_yuumi.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "995b8f45cd274378baea878bcf4f1b4711975e1518aaff49e77545d3226c7866"
+  },
+  {
+    "path": "champions/Zac.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_zac.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "2155186723b73a57bb071d9ccdbc51b09775c67ef1f1fe2cfed3b55bda4c5494"
+  },
+  {
+    "path": "champions/Zeri.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_zeri.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "1b13b1f744731313613fba530a209e4d72ba2ad0590b16d4c228ee8086b0e03b"
+  },
+  {
+    "path": "champions/Ziggs.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_ziggs.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "dde5fdc2e73938f5339ce0fbedca6b6b04630984b24c172348e6428380302638"
+  },
+  {
+    "path": "champions/Zoe.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/hero/s19_head_zoe.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "9877db1a1dea400fe60ccb5fe4d08c06c8b8908df2907534967aab63fec972de"
+  },
+  {
+    "path": "items/冕卫.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/crownguard.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "1c08ff251a485ec9b0e3a387cac196a7147f6583060a55e83f11ea85bd62570b"
+  },
+  {
+    "path": "items/反曲之弓.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1002.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "8ea1451e6a125595eeb6cd16a11de9a3325cff717ba356caf38c5e68cd223c7f"
+  },
+  {
+    "path": "items/圣盾使的誓约.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2023.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "d498dfa7f8408a82d60e07b416cc2641b7fb2296c87f5bdfbf5df9532b561615"
+  },
+  {
+    "path": "items/坚定之心.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/nightharvester.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "b577006055f148046361bb9a104189b2d70ae97cb37814f355b4a5467ccea585"
+  },
+  {
+    "path": "items/夜之锋刃.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2005.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "48b1f9c35ce230ad0c07d5dfc182d639833b82911ebaeb27f4c81a953a79367c"
+  },
+  {
+    "path": "items/大天使之杖.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2017.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "1cf633bbcf583a6ea16bd062ff2ef87998361530893becc833df8fee154b5c03"
+  },
+  {
+    "path": "items/天祈绘卷.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/s19_scrollofheavenlyprayer.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "2679ffd880e95919b67371fad2415eb5a2da6843cbf067f41964c97fac2a4a92"
+  },
+  {
+    "path": "items/女神之泪.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1004.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "a6e4ddc476aadfc01ce3da9d8f5bf9197f7f6c40c4e368375a7a3ce79bf516f9"
+  },
+  {
+    "path": "items/巨人捕手.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2046.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "2383960e3030dd5b3233981250c79b14bc38634951aba0aedf2cddab0810272d"
+  },
+  {
+    "path": "items/巨人腰带.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1007.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "4c4d4a2dc4076f14a30b548cb65f46fe258f3f3973d87ace8210bfb375c0d4de"
+  },
+  {
+    "path": "items/巴德的旅者号角.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/s19_bardhorn.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "37f94e726461f5079b636a2e88432b8ca27c4e72edeb319ec6a3bdb467b6bdc1"
+  },
+  {
+    "path": "items/异兽绘卷.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/s19_scrollofthebeast.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "60a62f9e2b500fefcd4275e9e5910b8a59451d9ae1e20e600f86a45590bd10df"
+  },
+  {
+    "path": "items/强袭者的链枷.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/strikersflail.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "8e4a69fd1d0c527720e7b096e7fc83300e6eab09bef4fb0c71a987c93599bcaa"
+  },
+  {
+    "path": "items/拳套.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1009.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "1800b7022de29ee1437661dbfb2eb8230576fce3011ff593a468ba2db84ebffa"
+  },
+  {
+    "path": "items/振奋盔甲.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/spiritvisage.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "b6b5e411071c185ca1642144f8da2ea54855f93da82fcb87f758af62d59a79d7"
+  },
+  {
+    "path": "items/斯特拉克的挑战护手.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/steraksgage.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "40793a379079b94993272606853735ee51253a5a9085ca58aced48d59b181aea"
+  },
+  {
+    "path": "items/无尽之刃.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2001.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "407277a92f3ee2a7af960b14fe70614ba0f0a8b1258394c3eca006edf7b060f2"
+  },
+  {
+    "path": "items/日炎斗篷.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2329.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "47d14077d778b4dd994f972935678396160c9c697e81f7c4240d95abef0a5913"
+  },
+  {
+    "path": "items/暴风之剑.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1001.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "32a1d55f437081db73d67bab5e75112a557d41406d0116788b545c81b5bf1649"
+  },
+  {
+    "path": "items/最后的轻语.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2053.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "1fbd826998ae387d4a501b83459f6b4268e0907cddd94a3a603816d4b13d78dc"
+  },
+  {
+    "path": "items/朔极之矛.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2004.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "43246da2926a1422326c733bfd57919429333073cff0ac5c2ecd7cff7e48f22b"
+  },
+  {
+    "path": "items/正义之手.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2039.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "f86e7d53adc4f97b4b77d152e9f4bd71259b97d1573dbe539ceb04bf2492b7d5"
+  },
+  {
+    "path": "items/水银.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2041.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "9919df9b8e2c55f10507d9531533ee501b695d44eb9fef5e6e5f93d0a5386b6b"
+  },
+  {
+    "path": "items/汲取剑.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2006.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "9f120b4864bf4fa51c2f177f9d70d13545bafb10e431d0e79f109f24080fa908"
+  },
+  {
+    "path": "items/泰坦的坚决.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2052.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "8d7e3c042483728e24c4ff3f57900d029756d4d4730e4f4e926f120f56964a75"
+  },
+  {
+    "path": "items/海克斯科技枪刃.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2003.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "e858f4af46b878bb953aa80e918c2fd7402f81fe6080e0bcfc240d7ec181d3f1"
+  },
+  {
+    "path": "items/海妖之怒.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/krakensfury.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "97d9b3568b490c5bf3cb6ae8ab502cd34dd86fdcee9c5396cd443fc83a28f32e"
+  },
+  {
+    "path": "items/狂徒铠甲.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2034.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "181b2fcc6bdf1d9ecb30028453ec5cd0415dab1839f360bd6cb05a70e82f37bd"
+  },
+  {
+    "path": "items/珠光护手.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2038.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "1c8e1be0b08222ba3eebd00dc1bc74582445f153e49fdfc340ee90a6065ce7c9"
+  },
+  {
+    "path": "items/班克斯的魔法帽.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2016.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "bb0881559b07d579779351f9d9798d5b4656c2e66ffb7ec9cb7d10096d778baf"
+  },
+  {
+    "path": "items/石像鬼石板甲.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2248.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "6e371bee95f58107c4c7c2dd273b9c53592d16b5cefe492ab0952ff6ac4f8468"
+  },
+  {
+    "path": "items/离子火花.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2019.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "74120fede27e17fbb07cc5e7d7bcefa0995e5cc4ee5ec73ac4d57cd9f06a465a"
+  },
+  {
+    "path": "items/秘法手套.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2044.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "6db8e9af1280869c319abbfd488d3bf866b26fdaf4b34e4cf0363a34d08db3ee"
+  },
+  {
+    "path": "items/红霸符.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2009.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "34249a1ed3532d7d949a79452f5ebd2daa8c3099c5ad6bc6f60d5d26bef00491"
+  },
+  {
+    "path": "items/纳什之牙.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/nashorstooth.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "365213b5358316be3c3f094296326673dd510b641ee683dda89361352372b143"
+  },
+  {
+    "path": "items/莫雷洛秘典.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2020.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "bd3148495321061a8388e737b779c408e68b8a88dc6b63200338b56f0292140a"
+  },
+  {
+    "path": "items/蓝霸符.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2222.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "ec22349d4ea00f3ba52b4ac0613d03949a1caea8be3137d430582b129cfb2660"
+  },
+  {
+    "path": "items/薄暮法袍.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/evenshroud.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "99d6812ec38106ffaa4955c7103862cf9c062f0b71a0f3b1969c7f7ac9c28dda"
+  },
+  {
+    "path": "items/虚空之杖.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/voidstaff.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "42b964938131a260d310cc84c98f4a6e007bdede40ef3fd2114b756d1482e00f"
+  },
+  {
+    "path": "items/负极斗篷.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1006.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "5f43867817e846cdbe2a1e5c24380ad9027c04ea9c3e6358acedb5ea734b5dea"
+  },
+  {
+    "path": "items/适应性头盔.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/adaptivehelm.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "30b0516e77b8879a7ee4f23952b99b341aa95337efe0fdbf0a808565e9957825"
+  },
+  {
+    "path": "items/金铲铲冠冕.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2036.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "c0143563992d4ee69ccfcd645365151718aa313b5edf5c5bfdce6e41c9cf8996"
+  },
+  {
+    "path": "items/锁子甲.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/1005.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "a22398e3b748b337005866bd36bff0a8f037308b631413fbaeb26252fb7b6c07"
+  },
+  {
+    "path": "items/锐利之刃.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2045.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "ae3861f1836bbac86fac1676d632da6241c8aa818630422a4929f8de58d54fff"
+  },
+  {
+    "path": "items/鬼索的狂暴之刃.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/gamedata/equip/2010.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "90cfe66bf42fdc3f2a5666b792a242437869140a7b00be7421d6c31c32baa987"
+  },
+  {
+    "path": "traits/DA_Akali_TrueDamage19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_freestyle.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "24e90571b776c8c26437dace24fa5caff7ed7cda0a381b8e4213a790c9d41523"
+  },
+  {
+    "path": "traits/DA_Alistar19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_country.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "15c3cbdaccae49652276725caf9cc982a7be1f802b192d3dc8777a0b1752109f"
+  },
+  {
+    "path": "traits/DA_Amumu19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_emo.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "2cce102cc9ad18c156c5ec65ba2a55b58c32915bd0c9ae3e6ddac4e897f6eb0a"
+  },
+  {
+    "path": "traits/DA_Arcanist19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_arcanist.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "15d74e072f0e608a4b75fe652ea6afe8578d528f1e23beebd57d677d00942ca2"
+  },
+  {
+    "path": "traits/DA_BaronNashor19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_onemonsterband.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "6b374f0b4f1e3c47a1dc88944594613659b31476931247ab315ceab29f6ea52b"
+  },
+  {
+    "path": "traits/DA_Bodyguard19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_bodyguard.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "9ab9f304dbffc28f369221762c2839b0b2d5f7dc7bc4023bd0edd68e5a212093"
+  },
+  {
+    "path": "traits/DA_Choreographer19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_choreographer.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "88e51190d97ac6e83195f3d09aca6d0448da58ce79e9d92d04acedd1daf52033"
+  },
+  {
+    "path": "traits/DA_Collab19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_collab.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "59897460d18b16070735332fb242405ae1b800408f588256049c2dc7e3ebdc48"
+  },
+  {
+    "path": "traits/DA_DemonVision19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_rock.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "ac83823d059211b1a82890469f05fa8d87b052b3014bc0adf9e5be6acab35219"
+  },
+  {
+    "path": "traits/DA_DrMundo19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_recordmogul.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "94b56cb451d29e67c6c36b57e7f5a8158946d27ef1bd8d47cb448c751b45de16"
+  },
+  {
+    "path": "traits/DA_EDM19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_edm.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "c98ce0baf073134d66fc53c6344d910df7177fdfc68814d8ffadfea6e6a0ce88"
+  },
+  {
+    "path": "traits/DA_Encore19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_encore.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "ccc7b552c3eb05d102df062d3d21c19db4ca2ee20ca0860f3518b8361dd02a4c"
+  },
+  {
+    "path": "traits/DA_Frontman19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_frontman.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "2676cace7ddb6aaafef72b96938e0effb75055b5a699ddac3e4c3ebd7bdd3fa9"
+  },
+  {
+    "path": "traits/DA_Garen19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_synthwave.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "121591104988e752da716fce83c0f4ccc4c3b0b27cc6a125fed21f06f76562ab"
+  },
+  {
+    "path": "traits/DA_GlitterBomb19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_hyperpop.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "7fb5ded3a684710734471bdbbc8e408f0692a83b2eac01edbfdcb20f6547dfcc"
+  },
+  {
+    "path": "traits/DA_Gwen19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_melodicheart.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "3f90c6b3f7cdb6a9b0a42b6fbdcd5e623014ffd64e50a21f96bf8c377f6036e9"
+  },
+  {
+    "path": "traits/DA_Heartsteel19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_heartsteel.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "0c438a1c248efc1bda611b34e2c8a3af175f3c6e4fadc130a3792665f7d4a690"
+  },
+  {
+    "path": "traits/DA_Heavenscale19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_gufeng.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "686eb0c01a83dbf2ead28d7ca4de076e49c3921192678a6919942faf27f4eced"
+  },
+  {
+    "path": "traits/DA_Hitmaker19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_hitmaker.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "2fc31f3ece43d3e3c1a6d43ac60618ba2ef8bee60bd36f49ed70af8c2cc2c1a5"
+  },
+  {
+    "path": "traits/DA_Illbeats19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_illbeats.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "8edabd7eef706b59f3b27ebd9d93d031295c20c2cdd498611c56d9bccaf94059"
+  },
+  {
+    "path": "traits/DA_IonicSpark19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_ionicspark.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "5ca0fe28e66ddef3e7e6e2c6bb624c2b61f0d1dca53a36dff31dcaa1074534ba"
+  },
+  {
+    "path": "traits/DA_Janna19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_windblessed.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "375a5e33271f032d26e6aa0977c0a3dc4d6b3dad5f80852ef3064a0dae433761"
+  },
+  {
+    "path": "traits/DA_Jazz19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_jazz.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "9110d1b055b790ec7a07376f33bc0eac46d2c656f40b5ab6fce763e60611bde3"
+  },
+  {
+    "path": "traits/DA_Juggernaut19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_juggernaut.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "1e8b369f02dcba4ad76ef2ab274c271ca4c247058c4bfaec5c743aece54e7466"
+  },
+  {
+    "path": "traits/DA_KDA19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_kda.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "bc62b0f54961e7418859c23ac239e5907d024893c9cf54c5ad873885652fd40a"
+  },
+  {
+    "path": "traits/DA_Malzahar19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_composer.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "d53bdf177127a23addb954013049348c3bbb2d3af3ba282a23e774086320dc02"
+  },
+  {
+    "path": "traits/DA_Manager19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_manager.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "c0e52997bc1e20030a7c8753b8e377e6e36bdf608ede619428eabaca908f9a84"
+  },
+  {
+    "path": "traits/DA_MissFortune19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_8_bit.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "f8d3203b638f35904107a67492c52101a35d33b354748778e013b28c464f016d"
+  },
+  {
+    "path": "traits/DA_Mosher19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_slayer.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "121dd875e733f7dbb91380c72a39b820378b08450c98600f560ce035a472feb5"
+  },
+  {
+    "path": "traits/DA_Nidalee19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_mariachi.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "a0eb83077d777919037d3e9e7dfc442001c26de121e578af7968ad1b7bfe4bf5"
+  },
+  {
+    "path": "traits/DA_Nunu19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_disco.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "2f40fd56fd3202570a147ca1872fa99a6aa2a5085e146c47695a82d08d4c063f"
+  },
+  {
+    "path": "traits/DA_OceanSong19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_oceansong.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "a81b06820844854a8e48a6695aed01533eb841f7b2ca0b052bd2a2f461a7c4e6"
+  },
+  {
+    "path": "traits/DA_Pentakill19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_pentakill.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "5041b758f2f80d42a194a18297f47f42fa046cc79d3115e76f32afb89c9c9cc2"
+  },
+  {
+    "path": "traits/DA_Prodigy19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_tradigy.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "9cc207b2804a9544cc52233b69966a8de86d53b5c117bd615e704d5023ed1d8d"
+  },
+  {
+    "path": "traits/DA_Rakan19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_boyband.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "402cdccf06c2d8f6817a5daafef3cb18e7318085d076c3f0c184799b4380986a"
+  },
+  {
+    "path": "traits/DA_Rell19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_synchmancer.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "bcb54bd17233ef0ff8426c9f894eac1b6625f1ffbfeaaad1091f172c4e8ac369"
+  },
+  {
+    "path": "traits/DA_Renegade19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_renegade.png",
+    "width": 96,
+    "height": 96,
+    "sha256": "f3cbfd3e701d39b988baca58e3ea4daaed2eb40dde0d5c8923ba40a9fde0a9b2"
+  },
+  {
+    "path": "traits/DA_RnB19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_r_b.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "a083c08c1cbf79d8cfd6a0970ceab8e3597576b8c929022404d00b36527db0a6"
+  },
+  {
+    "path": "traits/DA_Seraphine19_IndieTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_indie.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "ee93a63544d080626795f31c3b689da538ce895efa3c6df9ed7e28f60e1fa540"
+  },
+  {
+    "path": "traits/DA_Seraphine19_RisingStarTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_risingstar.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "26bcaa134ad0944be43cde8d8b94ae0b9522d6cb31cdb041219182b2de70b862"
+  },
+  {
+    "path": "traits/DA_Seraphine19_SuperstarTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_superstar.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "dbaf8981f78503254e3c9822e04cb1e2eae5d74f16a65dec079504202430002f"
+  },
+  {
+    "path": "traits/DA_Sona19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_producer.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "fa0cecaa3ea8520ff0834172310b9f77a68ede3713d891f28f225852d19fe825"
+  },
+  {
+    "path": "traits/DA_Swiftstriker19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_swiftstriker.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "7ea5851d643652260fc7c80b253e8c3b3549d5e1ff3fc2930ca666e10070ac2b"
+  },
+  {
+    "path": "traits/DA_Teemo19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_hypeman.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "277193ea5e48c82dc9c6c8c5d830f4d051c1a4c089757623be4a7329350eaaa9"
+  },
+  {
+    "path": "traits/DA_Trickshot19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_trickshot.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "ce7451fcfeb9c80abb2fa3ceeb74d6a18cd8be274511a7df9329e5a1cedcb5c9"
+  },
+  {
+    "path": "traits/DA_TrueDamage19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_truedamage.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "e05eb8718d0744c031c484855e8f342295788950f31e0646ac16b0c7c7673412"
+  },
+  {
+    "path": "traits/DA_TwistedFate19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_tango.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "52c1e18cdcd75e9b44e47fac3c206bd355aec57b0eeba60151c7f7c901c1ea21"
+  },
+  {
+    "path": "traits/DA_Virtuosos19.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_classical.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "02699d88c1cfe66e229032e480bdf119a25195d2b5f1990295e1e1f18d79e545"
+  },
+  {
+    "path": "traits/DA_Zeri19_UniqueTrait.png",
+    "url": "https://game.gtimg.cn/images/lol/act/jkzlk/mode19s20/trait/s19_trait_icon_goth.png",
+    "width": 128,
+    "height": 128,
+    "sha256": "280dea50a7902aeadd204c2cfac829c91efae80912fbb62d8aa89011264beab7"
+  }
+]
