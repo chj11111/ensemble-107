@@ -1,0 +1,121 @@
+import { chromium } from 'playwright-core'
+import { pathToFileURL } from 'node:url'
+import assert from 'node:assert/strict'
+
+const browser = await chromium.launch({ channel: process.env.CHROME_CHANNEL || 'chrome' })
+const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, offline: true })
+const page = await ctx.newPage()
+page.setDefaultTimeout(4000)
+const errors = []
+page.on('pageerror', (e) => errors.push(e))
+page.on('request', (r) => {
+  if (/^https?:/.test(r.url())) errors.push(r.url())
+})
+await page.addInitScript(() =>
+  Object.defineProperty(navigator, 'clipboard', { value: { writeText: async (t) => (window.copied = t) } }),
+)
+const item = (s) => page.locator(s)
+const button = (name) => page.getByRole('button', { name, exact: true }).click()
+const escape = () => page.keyboard.press('Escape')
+const roster = async () => await item('.occupied strong').allTextContents()
+const verify = async () => {
+  assert.equal((await roster()).length, 9)
+  assert.ok((await item('.occupied .note').count()) >= 3)
+  assert.ok((await item('.bond-list .bond').count()) >= 9)
+  assert.ok(await item('.bond-count.ready').isVisible())
+}
+try {
+  await page.goto(pathToFileURL(process.cwd() + '/合奏107.html').href)
+  await item('.occupied').first().waitFor()
+  await verify()
+  const original = await roster()
+  await button('复制阵容')
+  assert.ok(
+    await page.evaluate(() => window.copied.includes('运营路线') && window.copied.includes('合奏池')),
+  )
+  await button('收藏阵容')
+  await button('镜像')
+  assert.notDeepEqual(await roster(), original)
+  await button('重置')
+  assert.deepEqual(await roster(), original)
+  const free = item('.vacant').first()
+  const index = await free.getAttribute('data-index')
+  const a = await item('.occupied').first().boundingBox(),
+    z = await free.boundingBox()
+  await page.mouse.move(a.x + a.width / 2, a.y + a.height / 2)
+  await page.mouse.down()
+  await page.mouse.move(z.x + z.width / 2, z.y + z.height / 2, { steps: 8 })
+  await page.mouse.up()
+  assert.equal(await item('[data-index="' + index + '"] strong').textContent(), original[0])
+  await button('重置')
+  await item('.ensemble').click()
+  assert.ok(await item('dialog').getByText('已上阵').isVisible())
+  await escape()
+  for (const level of [4, 5, 6, 7, 8, 9, 10]) {
+    await item('.steps button')
+      .nth(level - 4)
+      .click()
+    assert.equal((await roster()).length, level)
+    assert.ok((await item('.note').count()) >= 3)
+    assert.equal(await item('.plan-line.active .face').count(), level)
+  }
+  assert.ok((await roster()).includes('娑娜'))
+  await item('.steps button').nth(5).click()
+  await item('.occupied').filter({ hasText: '希瓦娜' }).click()
+  await button('替换弈子')
+  await item('dialog input').fill('蕾欧娜')
+  await item('.chargrid button').first().click()
+  await button('换入并重算')
+  await item('dialog').waitFor({ state: 'detached' })
+  await verify()
+  assert.ok((await roster()).includes('蕾欧娜') && !(await roster()).includes('希瓦娜'))
+  await button('换一套')
+  await verify()
+  await button('编辑弈子')
+  await button('清空')
+  assert.ok(await item('.picker-foot button').isDisabled())
+  await item('.search input').fill('鳄鱼 死歌、德莱文，凯南 永恩')
+  await button('导入并生成')
+  await item('dialog').waitFor({ state: 'detached' })
+  assert.ok((await item('.pool').textContent()).includes('雷克顿'))
+  await verify()
+  await page.reload()
+  await item('.pool').waitFor()
+  assert.ok((await item('.pool').textContent()).includes('雷克顿'))
+  await item('.fave-link').click()
+  await item('.saved button').first().click()
+  assert.deepEqual(await roster(), original)
+  await button('取消收藏')
+  await page.setViewportSize({ width: 390, height: 844 })
+  await button('编辑弈子')
+  await button('常见组合 · 40')
+  assert.equal(await item('.group-list button').count(), 40)
+  await item('.group-list button').first().click()
+  await item('.picker-foot button').click()
+  await item('dialog').waitFor({ state: 'detached' })
+  await verify()
+  await button('编辑弈子')
+  await button('清空')
+  await item('.filters button').nth(1).click()
+  await item('.chargrid button').filter({ hasText: '伊莉丝' }).click()
+  await item('.filters button').nth(2).click()
+  await item('.chargrid button').filter({ hasText: '卡尔萨斯' }).click()
+  await item('.chargrid button').filter({ hasText: '奇亚娜' }).click()
+  await button('一键补全')
+  await item('.picker-foot button').click()
+  await item('dialog').waitFor({ state: 'detached' })
+  await verify()
+  for (const width of [320, 375, 390, 430, 540, 640, 768, 812, 900, 1024, 1180, 1280, 1440, 1920]) {
+    await page.setViewportSize({ width, height: 800 })
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)
+    assert.equal(overflow, 0, '页面超宽 ' + width)
+  }
+  assert.deepEqual(
+    await page.evaluate(() => [...document.images].filter((i) => !i.naturalWidth).map((i) => i.alt)),
+    [],
+  )
+  assert.deepEqual(errors, [])
+  console.log('离线文件验证通过，拖放、替换、收藏、刷新、导入、补全、切换阶段及 14 种屏宽均正常。')
+} finally {
+  await browser.close()
+}
