@@ -1,0 +1,13 @@
+node_modules/
+dist/
+research/
+.DS_Store
+playwright-report/
+.env
+.env.*
+*.log
+# Private user-provided art and the build embedding it stay local.
+/public/assets/champions/
+/public/assets/traits/
+/public/assets/items/
+/合奏107.html
