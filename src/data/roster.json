@@ -1,0 +1,1942 @@
+{
+  "units": [
+    {
+      "id": "Elise",
+      "name": "伊莉丝",
+      "cost": 1,
+      "traits": [
+        "离子火花",
+        "主唱"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "结茧"
+    },
+    {
+      "id": "Gnar",
+      "name": "纳尔",
+      "cost": 1,
+      "traits": [
+        "五杀乐队",
+        "花式射手"
+      ],
+      "role": "混伤专家",
+      "range": 4,
+      "unlock": "",
+      "skill": "硬石摇滚"
+    },
+    {
+      "id": "Katarina",
+      "name": "卡特琳娜",
+      "cost": 1,
+      "traits": [
+        "古典乐",
+        "舞者"
+      ],
+      "role": "魔法战士",
+      "range": 1,
+      "unlock": "",
+      "skill": "刀锋奏鸣曲"
+    },
+    {
+      "id": "Kayn",
+      "name": "凯隐",
+      "cost": 1,
+      "traits": [
+        "心之钢",
+        "舞者"
+      ],
+      "role": "物理战士",
+      "range": 1,
+      "unlock": "",
+      "skill": "夜之黑影"
+    },
+    {
+      "id": "Kennen",
+      "name": "凯南",
+      "cost": 1,
+      "traits": [
+        "真实伤害",
+        "护卫"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "电流冲击"
+    },
+    {
+      "id": "Kobuko",
+      "name": "可酷伯",
+      "cost": 1,
+      "traits": [
+        "高能流行",
+        "主唱"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "给两星吉格斯 1 件装备",
+      "skill": "燥起来！"
+    },
+    {
+      "id": "Lillia",
+      "name": "莉莉娅",
+      "cost": 1,
+      "traits": [
+        "K/DA",
+        "护卫"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "我们爱你们，K/DA"
+    },
+    {
+      "id": "Neeko",
+      "name": "妮蔻",
+      "cost": 1,
+      "traits": [
+        "K/DA",
+        "安可",
+        "天才"
+      ],
+      "role": "魔法术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "K/DA粉丝俱乐部"
+    },
+    {
+      "id": "Olaf",
+      "name": "奥拉夫",
+      "cost": 1,
+      "traits": [
+        "五杀乐队",
+        "摇滚恶魔",
+        "主宰"
+      ],
+      "role": "物理坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "诸神黄昏摇滚"
+    },
+    {
+      "id": "Sett",
+      "name": "瑟提",
+      "cost": 1,
+      "traits": [
+        "心之钢",
+        "主唱"
+      ],
+      "role": "物理坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "我行我路"
+    },
+    {
+      "id": "Taric",
+      "name": "塔里克",
+      "cost": 1,
+      "traits": [
+        "海之歌",
+        "主宰"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "美妙回响"
+    },
+    {
+      "id": "Varus",
+      "name": "韦鲁斯",
+      "cost": 1,
+      "traits": [
+        "摇滚恶魔",
+        "安可"
+      ],
+      "role": "物理术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "一千根箭"
+    },
+    {
+      "id": "Yunara",
+      "name": "芸阿娜",
+      "cost": 1,
+      "traits": [
+        "离子火花",
+        "迅击鼓手"
+      ],
+      "role": "物理射手",
+      "range": 4,
+      "unlock": "",
+      "skill": "青春灵蕴拳"
+    },
+    {
+      "id": "Ziggs",
+      "name": "吉格斯",
+      "cost": 1,
+      "traits": [
+        "高能流行",
+        "法师",
+        "迅击鼓手"
+      ],
+      "role": "魔法射手",
+      "range": 4,
+      "unlock": "",
+      "skill": "闪粉炸弹"
+    },
+    {
+      "id": "Zoe",
+      "name": "佐伊",
+      "cost": 1,
+      "traits": [
+        "海之歌",
+        "法师"
+      ],
+      "role": "魔法术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "板式网球"
+    },
+    {
+      "id": "Annie",
+      "name": "安妮",
+      "cost": 2,
+      "traits": [
+        "离子火花",
+        "法师",
+        "主宰"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "就是我们点的火"
+    },
+    {
+      "id": "Ashe",
+      "name": "艾希",
+      "cost": 2,
+      "traits": [
+        "海之歌",
+        "迅击鼓手"
+      ],
+      "role": "物理射手",
+      "range": 5,
+      "unlock": "给一名海之歌弈子 2 件装备",
+      "skill": "感觉射射射"
+    },
+    {
+      "id": "Camille",
+      "name": "卡蜜尔",
+      "cost": 2,
+      "traits": [
+        "摇滚恶魔",
+        "舞者"
+      ],
+      "role": "物理战士",
+      "range": 1,
+      "unlock": "",
+      "skill": "穿心钩索"
+    },
+    {
+      "id": "Ezreal",
+      "name": "伊泽瑞尔",
+      "cost": 2,
+      "traits": [
+        "心之钢",
+        "安可"
+      ],
+      "role": "物理术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "咬紧牙关"
+    },
+    {
+      "id": "Gragas",
+      "name": "古拉加斯",
+      "cost": 2,
+      "traits": [
+        "K/DA",
+        "主宰"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "粉丝欢闹"
+    },
+    {
+      "id": "Illaoi",
+      "name": "俄洛伊",
+      "cost": 2,
+      "traits": [
+        "大触打击乐",
+        "主唱"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "金曲版税"
+    },
+    {
+      "id": "Jax",
+      "name": "贾克斯",
+      "cost": 2,
+      "traits": [
+        "电子舞曲",
+        "护卫",
+        "迅击鼓手"
+      ],
+      "role": "魔法战士",
+      "range": 1,
+      "unlock": "",
+      "skill": "瞬间上头"
+    },
+    {
+      "id": "Karthus",
+      "name": "卡尔萨斯",
+      "cost": 2,
+      "traits": [
+        "五杀乐队",
+        "法师"
+      ],
+      "role": "魔法术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "安魂曲"
+    },
+    {
+      "id": "Lucian",
+      "name": "卢锡安",
+      "cost": 2,
+      "traits": [
+        "爵士乐",
+        "音乐制作人",
+        "安可"
+      ],
+      "role": "物理术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "冷酷追击"
+    },
+    {
+      "id": "Lulu",
+      "name": "璐璐",
+      "cost": 2,
+      "traits": [
+        "高能流行",
+        "编舞师"
+      ],
+      "role": "魔法术师",
+      "range": 4,
+      "unlock": "激活高能流行，其成员共施法 10 次",
+      "skill": "气氛女孩"
+    },
+    {
+      "id": "Lux",
+      "name": "拉克丝",
+      "cost": 2,
+      "traits": [
+        "离子火花",
+        "天才"
+      ],
+      "role": "魔法术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "拉克丝拉克丝射线！"
+    },
+    {
+      "id": "Nasus",
+      "name": "内瑟斯",
+      "cost": 2,
+      "traits": [
+        "古典乐",
+        "护卫"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "文艺恩主"
+    },
+    {
+      "id": "Qiyana",
+      "name": "奇亚娜",
+      "cost": 2,
+      "traits": [
+        "真实伤害",
+        "非主流"
+      ],
+      "role": "物理战士",
+      "range": 1,
+      "unlock": "",
+      "skill": "随机播放歌单"
+    },
+    {
+      "id": "RenataGlasc",
+      "name": "烈娜塔·戈拉斯克",
+      "cost": 2,
+      "traits": [
+        "古典乐",
+        "编舞师"
+      ],
+      "role": "魔法术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "音谋诡计"
+    },
+    {
+      "id": "Renekton",
+      "name": "雷克顿",
+      "cost": 2,
+      "traits": [
+        "海之歌",
+        "主唱"
+      ],
+      "role": "物理坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "鳄鱼摇滚"
+    },
+    {
+      "id": "Samira",
+      "name": "莎弥拉",
+      "cost": 2,
+      "traits": [
+        "古典乐",
+        "非主流",
+        "花式射手"
+      ],
+      "role": "物理术师",
+      "range": 4,
+      "unlock": "给一名古典乐、非主流或花式射手弈子 2 件装备",
+      "skill": "子弹与玫瑰"
+    },
+    {
+      "id": "SeraphineIndie",
+      "name": "萨勒芬妮",
+      "cost": 2,
+      "traits": [
+        "独立音乐人"
+      ],
+      "role": "魔法术师",
+      "range": 4,
+      "unlock": "第 2 阶段选秀前刷新 4 次商店",
+      "skill": "宠粉直播"
+    },
+    {
+      "id": "Tristana",
+      "name": "崔丝塔娜",
+      "cost": 2,
+      "traits": [
+        "高能流行",
+        "音乐制作人"
+      ],
+      "role": "物理术师",
+      "range": 4,
+      "unlock": "激活高能流行期间完成 5 次击杀",
+      "skill": "爆头狂摇"
+    },
+    {
+      "id": "Amumu",
+      "name": "阿木木",
+      "cost": 3,
+      "traits": [
+        "EMO"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "如此悲伤而孤独"
+    },
+    {
+      "id": "Bard",
+      "name": "巴德",
+      "cost": 3,
+      "traits": [
+        "爵士乐",
+        "迅击鼓手"
+      ],
+      "role": "魔法射手",
+      "range": 4,
+      "unlock": "",
+      "skill": "来与我共嗡"
+    },
+    {
+      "id": "Braum",
+      "name": "布隆",
+      "cost": 3,
+      "traits": [
+        "大触打击乐",
+        "主宰"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "重打猛击"
+    },
+    {
+      "id": "Briar",
+      "name": "贝蕾亚",
+      "cost": 3,
+      "traits": [
+        "离子火花",
+        "舞者"
+      ],
+      "role": "物理刺客",
+      "range": 1,
+      "unlock": "",
+      "skill": "零食噬击"
+    },
+    {
+      "id": "Draven",
+      "name": "德莱文",
+      "cost": 3,
+      "traits": [
+        "大触打击乐",
+        "花式射手"
+      ],
+      "role": "物理术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "你让我团团转(就像把飞斧)"
+    },
+    {
+      "id": "Ekko",
+      "name": "艾克",
+      "cost": 3,
+      "traits": [
+        "真实伤害",
+        "主宰",
+        "天才"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "时光倒流"
+    },
+    {
+      "id": "Evelynn",
+      "name": "伊芙琳",
+      "cost": 3,
+      "traits": [
+        "K/DA",
+        "非主流"
+      ],
+      "role": "魔法战士",
+      "range": 1,
+      "unlock": "上阵 3 名不同的 K/DA 或非主流弈子",
+      "skill": "VILLAIN(反派)"
+    },
+    {
+      "id": "Galio",
+      "name": "加里奥",
+      "cost": 3,
+      "traits": [
+        "爵士乐",
+        "主唱"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "奏响风暴"
+    },
+    {
+      "id": "KSante",
+      "name": "奎桑提",
+      "cost": 3,
+      "traits": [
+        "心之钢",
+        "护卫"
+      ],
+      "role": "物理坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "在你的世界！"
+    },
+    {
+      "id": "Kaisa",
+      "name": "卡莎",
+      "cost": 3,
+      "traits": [
+        "K/DA",
+        "花式射手"
+      ],
+      "role": "物理射手",
+      "range": 5,
+      "unlock": "",
+      "skill": "弹如雨下"
+    },
+    {
+      "id": "Malzahar",
+      "name": "玛尔扎哈",
+      "cost": 3,
+      "traits": [
+        "作曲家",
+        "天才"
+      ],
+      "role": "魔法术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "禁忌魔音"
+    },
+    {
+      "id": "Senna",
+      "name": "赛娜",
+      "cost": 3,
+      "traits": [
+        "真实伤害",
+        "音乐制作人"
+      ],
+      "role": "物理术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "混响消亡"
+    },
+    {
+      "id": "Swain",
+      "name": "斯维因",
+      "cost": 3,
+      "traits": [
+        "摇滚恶魔",
+        "法师",
+        "主唱"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "残酷恶魔的行动纲领"
+    },
+    {
+      "id": "Syndra",
+      "name": "辛德拉",
+      "cost": 3,
+      "traits": [
+        "海之歌",
+        "编舞师"
+      ],
+      "role": "魔法术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "发球时间"
+    },
+    {
+      "id": "Tibbers",
+      "name": "提伯斯",
+      "cost": 3,
+      "traits": [
+        "离子火花",
+        "护卫"
+      ],
+      "role": "物理坦克",
+      "range": 1,
+      "unlock": "给两星安妮 1 件装备",
+      "skill": "女孩最好的朋友"
+    },
+    {
+      "id": "Viego",
+      "name": "佛耶戈",
+      "cost": 3,
+      "traits": [
+        "五杀乐队",
+        "编舞师",
+        "舞者"
+      ],
+      "role": "物理战士",
+      "range": 1,
+      "unlock": "",
+      "skill": "特别对待"
+    },
+    {
+      "id": "Ahri",
+      "name": "阿狸",
+      "cost": 4,
+      "traits": [
+        "K/DA",
+        "编舞师"
+      ],
+      "role": "魔法术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "让星火坠落"
+    },
+    {
+      "id": "Alistar",
+      "name": "阿利斯塔",
+      "cost": 4,
+      "traits": [
+        "乡村音乐"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "7 级，给一名术师或射手装备锁子甲",
+      "skill": "雨中哭泣的蓝奶牛"
+    },
+    {
+      "id": "Alune",
+      "name": "拉露恩",
+      "cost": 4,
+      "traits": [
+        "心之钢",
+        "经纪人",
+        "天才"
+      ],
+      "role": "魔法术师",
+      "range": 4,
+      "unlock": "7 级，上阵 4 名不同的心之钢或天才弈子",
+      "skill": "聚光灯"
+    },
+    {
+      "id": "Aurora",
+      "name": "阿萝拉",
+      "cost": 4,
+      "traits": [
+        "离子火花",
+        "非主流"
+      ],
+      "role": "魔法术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "双界缝隙"
+    },
+    {
+      "id": "Garen",
+      "name": "盖伦",
+      "cost": 4,
+      "traits": [
+        "合成器浪潮",
+        "编舞师"
+      ],
+      "role": "物理坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "真理之剑"
+    },
+    {
+      "id": "Graves",
+      "name": "格雷福斯",
+      "cost": 4,
+      "traits": [
+        "海之歌",
+        "非主流"
+      ],
+      "role": "物理战士",
+      "range": 2,
+      "unlock": "",
+      "skill": "左手腾空"
+    },
+    {
+      "id": "Jhin",
+      "name": "烬",
+      "cost": 4,
+      "traits": [
+        "古典乐",
+        "安可"
+      ],
+      "role": "物理专家",
+      "range": 5,
+      "unlock": "",
+      "skill": "弦乐四重奏"
+    },
+    {
+      "id": "Jinx",
+      "name": "金克丝",
+      "cost": 4,
+      "traits": [
+        "离子火花",
+        "音乐制作人"
+      ],
+      "role": "物理射手",
+      "range": 4,
+      "unlock": "7 级，给一名离子火花或音乐制作人弈子 3 件装备",
+      "skill": "轰轰砰砰"
+    },
+    {
+      "id": "Kayle",
+      "name": "凯尔",
+      "cost": 4,
+      "traits": [
+        "五杀乐队",
+        "迅击鼓手"
+      ],
+      "role": "魔法射手",
+      "range": 4,
+      "unlock": "7 级，上阵 4 名不同的五杀乐队或迅击鼓手弈子",
+      "skill": "前往地狱的阶梯"
+    },
+    {
+      "id": "Leona",
+      "name": "蕾欧娜",
+      "cost": 4,
+      "traits": [
+        "K/DA",
+        "护卫",
+        "经纪人"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "协调灯光秀"
+    },
+    {
+      "id": "Locke",
+      "name": "洛克",
+      "cost": 4,
+      "traits": [
+        "摇滚恶魔",
+        "迅击鼓手"
+      ],
+      "role": "魔法刺客",
+      "range": 1,
+      "unlock": "",
+      "skill": "逐罪 (驱魔大钉之歌)"
+    },
+    {
+      "id": "Mel",
+      "name": "梅尔",
+      "cost": 4,
+      "traits": [
+        "R&B",
+        "法师"
+      ],
+      "role": "魔法术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "蓝调之锁链"
+    },
+    {
+      "id": "Shyvana",
+      "name": "希瓦娜",
+      "cost": 4,
+      "traits": [
+        "离子火花",
+        "主唱"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "龙之力量"
+    },
+    {
+      "id": "Thresh",
+      "name": "锤石",
+      "cost": 4,
+      "traits": [
+        "古典乐",
+        "主唱"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "古典乐令敌人累计沉醉 275 秒",
+      "skill": "魂引之灯 (再现)"
+    },
+    {
+      "id": "Vayne",
+      "name": "薇恩",
+      "cost": 4,
+      "traits": [
+        "摇滚恶魔",
+        "花式射手"
+      ],
+      "role": "物理射手",
+      "range": 5,
+      "unlock": "7 级，不同摇滚恶魔或花式射手弈子共 5 星",
+      "skill": "至暗时刻"
+    },
+    {
+      "id": "Wukong",
+      "name": "孙悟空",
+      "cost": 4,
+      "traits": [
+        "国风"
+      ],
+      "role": "物理坦克",
+      "range": 1,
+      "unlock": "霞在场时全队累计造成 25000 伤害",
+      "skill": "万千幻象戏法"
+    },
+    {
+      "id": "Xayah",
+      "name": "霞",
+      "cost": 4,
+      "traits": [
+        "国风",
+        "音乐制作人"
+      ],
+      "role": "物理术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "羽刃飞如风中叶"
+    },
+    {
+      "id": "Yasuo",
+      "name": "亚索",
+      "cost": 4,
+      "traits": [
+        "真实伤害",
+        "舞者"
+      ],
+      "role": "物理战士",
+      "range": 1,
+      "unlock": "7 级，不同真实伤害或舞者弈子共 6 星",
+      "skill": "狂风绝息斩"
+    },
+    {
+      "id": "Yone",
+      "name": "永恩",
+      "cost": 4,
+      "traits": [
+        "心之钢",
+        "舞者"
+      ],
+      "role": "物理战士",
+      "range": 1,
+      "unlock": "",
+      "skill": "两面"
+    },
+    {
+      "id": "Yorick",
+      "name": "约里克",
+      "cost": 4,
+      "traits": [
+        "五杀乐队",
+        "主宰"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "死之舞"
+    },
+    {
+      "id": "Yuumi",
+      "name": "悠米",
+      "cost": 4,
+      "traits": [
+        "大触打击乐",
+        "安可"
+      ],
+      "role": "魔法术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "女孩，把你的唱片放在 (你的头上)"
+    },
+    {
+      "id": "Zac",
+      "name": "扎克",
+      "cost": 4,
+      "traits": [
+        "海之歌",
+        "主宰"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "7 级，上阵 5 名不同的海之歌或主宰弈子",
+      "skill": "炮弹式入水！"
+    },
+    {
+      "id": "AkaliKDA",
+      "name": "阿卡丽（K/DA）",
+      "cost": 5,
+      "traits": [
+        "K/DA"
+      ],
+      "role": "物理刺客",
+      "range": 1,
+      "unlock": "不同 K/DA 弈子共 12 星，且未解锁真实伤害阿卡丽",
+      "skill": "滑板少女"
+    },
+    {
+      "id": "AkaliTrueDamage",
+      "name": "阿卡丽（真实伤害）",
+      "cost": 5,
+      "traits": [
+        "真实伤害",
+        "说唱女王"
+      ],
+      "role": "魔法战士",
+      "range": 1,
+      "unlock": "真实伤害累计 320 点珠光贵气，且未解锁 K/DA 阿卡丽",
+      "skill": "像多米诺被推翻"
+    },
+    {
+      "id": "Aphelios",
+      "name": "厄斐琉斯",
+      "cost": 5,
+      "traits": [
+        "心之钢"
+      ],
+      "role": "物理射手",
+      "range": 5,
+      "unlock": "上阵两星拉露恩或两星永恩",
+      "skill": "“邦呀 邦呀 邦呀”"
+    },
+    {
+      "id": "DrMundo",
+      "name": "蒙多医生",
+      "cost": 5,
+      "traits": [
+        "唱片大亨",
+        "经纪人"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "大买卖"
+    },
+    {
+      "id": "Gwen",
+      "name": "格温",
+      "cost": 5,
+      "traits": [
+        "离子火花",
+        "灵罗吉他"
+      ],
+      "role": "魔法战士",
+      "range": 2,
+      "unlock": "离子火花粉丝累计应援 250 次",
+      "skill": "长夜发亮的花火"
+    },
+    {
+      "id": "Janna",
+      "name": "迦娜",
+      "cost": 5,
+      "traits": [
+        "乐风仙子",
+        "国风",
+        "天才"
+      ],
+      "role": "魔法术师",
+      "range": 4,
+      "unlock": "霞在场时累计获得 25 金币利息",
+      "skill": "天风赞歌"
+    },
+    {
+      "id": "LeeSin",
+      "name": "李青",
+      "cost": 5,
+      "traits": [
+        "国风"
+      ],
+      "role": "物理战士",
+      "range": 1,
+      "unlock": "霞在场时累计造成 40 点玩家伤害",
+      "skill": "天界连击，震慑苍穹"
+    },
+    {
+      "id": "MissFortune",
+      "name": "厄运小姐",
+      "cost": 5,
+      "traits": [
+        "8比特音乐",
+        "音乐制作人"
+      ],
+      "role": "物理术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "弹球奇才"
+    },
+    {
+      "id": "Mordekaiser",
+      "name": "莫德凯撒",
+      "cost": 5,
+      "traits": [
+        "五杀乐队"
+      ],
+      "role": "魔法战士",
+      "range": 1,
+      "unlock": "不同五杀乐队弈子共 9 星",
+      "skill": "末日之手"
+    },
+    {
+      "id": "Nidalee",
+      "name": "奈德丽",
+      "cost": 5,
+      "traits": [
+        "马里亚奇",
+        "编舞师"
+      ],
+      "role": "魔法战士",
+      "range": 6,
+      "unlock": "",
+      "skill": "猛扑派对/生命之舞"
+    },
+    {
+      "id": "Nunu",
+      "name": "努努和威朗普",
+      "cost": 5,
+      "traits": [
+        "迪斯科",
+        "主唱"
+      ],
+      "role": "魔法专家",
+      "range": 1,
+      "unlock": "",
+      "skill": "迪斯科时间到！"
+    },
+    {
+      "id": "Pyke",
+      "name": "派克",
+      "cost": 5,
+      "traits": [
+        "摇滚恶魔",
+        "非主流"
+      ],
+      "role": "物理战士",
+      "range": 1,
+      "unlock": "7 级，战斗结束时至少持有 85 金币",
+      "skill": "赐你处决"
+    },
+    {
+      "id": "Rell",
+      "name": "芮尔",
+      "cost": 5,
+      "traits": [
+        "R&B",
+        "节奏大师"
+      ],
+      "role": "魔法坦克",
+      "range": 1,
+      "unlock": "",
+      "skill": "韵律爆音 / 金属小马俱乐部"
+    },
+    {
+      "id": "Taliyah",
+      "name": "塔莉垭",
+      "cost": 5,
+      "traits": [
+        "海之歌",
+        "安可"
+      ],
+      "role": "魔法术师",
+      "range": 4,
+      "unlock": "开战时，海之歌格子内每个费用各站一名弈子",
+      "skill": "人群冲浪"
+    },
+    {
+      "id": "Teemo",
+      "name": "提莫",
+      "cost": 5,
+      "traits": [
+        "高能流行",
+        "气氛大王"
+      ],
+      "role": "魔法术师",
+      "range": 4,
+      "unlock": "高能流行累计获得 900 点热度",
+      "skill": "病毒式传播"
+    },
+    {
+      "id": "TwistedFate",
+      "name": "崔斯特",
+      "cost": 5,
+      "traits": [
+        "探戈",
+        "花式射手"
+      ],
+      "role": "魔法射手",
+      "range": 4,
+      "unlock": "",
+      "skill": "百搭可塔朵"
+    },
+    {
+      "id": "Vi",
+      "name": "蔚",
+      "cost": 5,
+      "traits": [
+        "电子舞曲",
+        "主宰"
+      ],
+      "role": "物理战士",
+      "range": 1,
+      "unlock": "",
+      "skill": "节拍痛击"
+    },
+    {
+      "id": "Vladimir",
+      "name": "弗拉基米尔",
+      "cost": 5,
+      "traits": [
+        "古典乐",
+        "法师"
+      ],
+      "role": "魔法战士",
+      "range": 2,
+      "unlock": "8 级，棋盘前两排仅放一名弈子",
+      "skill": "歌剧魅影"
+    },
+    {
+      "id": "Zeri",
+      "name": "泽丽",
+      "cost": 5,
+      "traits": [
+        "哥特",
+        "迅击鼓手"
+      ],
+      "role": "物理术师",
+      "range": 4,
+      "unlock": "",
+      "skill": "午夜镭射"
+    },
+    {
+      "id": "BaronNashor",
+      "name": "纳什男爵",
+      "cost": 7,
+      "traits": [
+        "一只怪乐团"
+      ],
+      "role": "物理战士",
+      "range": 2,
+      "unlock": "集齐 5 位男爵乐团成员，最强玛尔扎哈累计造成 60000 伤害",
+      "skill": "乐团成团"
+    },
+    {
+      "id": "Rakan",
+      "name": "洛",
+      "cost": 7,
+      "traits": [
+        "幻翎BOYS",
+        "编舞师"
+      ],
+      "role": "魔法刺客",
+      "range": 2,
+      "unlock": "8 级及以上，分别完成 4 连胜和 3 连败",
+      "skill": "翩若孔雀"
+    },
+    {
+      "id": "Smeech",
+      "name": "史密奇",
+      "cost": 7,
+      "traits": [
+        "爵士乐",
+        "舞者"
+      ],
+      "role": "物理专家",
+      "range": 1,
+      "unlock": "9 级，激活至少 9 个非独特羁绊",
+      "skill": "节奏上扬"
+    },
+    {
+      "id": "Sona",
+      "name": "娑娜",
+      "cost": 7,
+      "traits": [
+        "音乐总监",
+        "合奏"
+      ],
+      "role": "魔法专家",
+      "range": 10,
+      "unlock": "10 级，合奏弈子在玩家对战中累计触发 20 次灵光一闪",
+      "skill": "客串：娑娜"
+    }
+  ],
+  "traits": [
+    {
+      "id": "DA_Arcanist19",
+      "name": "法师",
+      "levels": [
+        2,
+        4,
+        6
+      ],
+      "colors": [
+        1,
+        2,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_arcanist19.png"
+    },
+    {
+      "id": "DA_Bodyguard19",
+      "name": "护卫",
+      "levels": [
+        2,
+        4,
+        6
+      ],
+      "colors": [
+        1,
+        2,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_bodyguard19.png"
+    },
+    {
+      "id": "DA_Choreographer19",
+      "name": "编舞师",
+      "levels": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "colors": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_choreographer19.png"
+    },
+    {
+      "id": "DA_Collab19",
+      "name": "合奏",
+      "levels": [
+        3,
+        5
+      ],
+      "colors": [
+        1,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_collab19.png"
+    },
+    {
+      "id": "DA_Encore19",
+      "name": "安可",
+      "levels": [
+        2,
+        4
+      ],
+      "colors": [
+        1,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_encore19.png"
+    },
+    {
+      "id": "DA_Frontman19",
+      "name": "主唱",
+      "levels": [
+        2,
+        4,
+        6
+      ],
+      "colors": [
+        1,
+        2,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_frontman19.png"
+    },
+    {
+      "id": "DA_Hitmaker19",
+      "name": "音乐制作人",
+      "levels": [
+        2,
+        4
+      ],
+      "colors": [
+        1,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_hitmaker19.png"
+    },
+    {
+      "id": "DA_Juggernaut19",
+      "name": "主宰",
+      "levels": [
+        2,
+        4,
+        6
+      ],
+      "colors": [
+        1,
+        2,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_juggernaut19.png"
+    },
+    {
+      "id": "DA_Manager19",
+      "name": "经纪人",
+      "levels": [
+        2,
+        3,
+        4
+      ],
+      "colors": [
+        1,
+        3,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_manager19.png"
+    },
+    {
+      "id": "DA_Mosher19",
+      "name": "舞者",
+      "levels": [
+        2,
+        4,
+        6
+      ],
+      "colors": [
+        1,
+        2,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_mosher19.png"
+    },
+    {
+      "id": "DA_Prodigy19",
+      "name": "天才",
+      "levels": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "colors": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_prodigy19.png"
+    },
+    {
+      "id": "DA_Renegade19",
+      "name": "非主流",
+      "levels": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "colors": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_renegade19.png"
+    },
+    {
+      "id": "DA_Swiftstriker19",
+      "name": "迅击鼓手",
+      "levels": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "colors": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_swiftstriker19.png"
+    },
+    {
+      "id": "DA_Trickshot19",
+      "name": "花式射手",
+      "levels": [
+        2,
+        3,
+        4
+      ],
+      "colors": [
+        1,
+        2,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/classes/da_trickshot19.png"
+    },
+    {
+      "id": "DA_Akali_TrueDamage19_UniqueTrait",
+      "name": "说唱女王",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_akali_truedamage19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Alistar19_UniqueTrait",
+      "name": "乡村音乐",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_alistar19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Amumu19_UniqueTrait",
+      "name": "EMO",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_amumu19_uniquetrait.png"
+    },
+    {
+      "id": "DA_BaronNashor19_UniqueTrait",
+      "name": "一只怪乐团",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_baronnashor19_uniquetrait.png"
+    },
+    {
+      "id": "DA_DemonVision19",
+      "name": "摇滚恶魔",
+      "levels": [
+        3,
+        4,
+        5,
+        7
+      ],
+      "colors": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_demonvision19.png"
+    },
+    {
+      "id": "DA_DrMundo19_UniqueTrait",
+      "name": "唱片大亨",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_drmundo19_uniquetrait.png"
+    },
+    {
+      "id": "DA_EDM19",
+      "name": "电子舞曲",
+      "levels": [
+        2
+      ],
+      "colors": [
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_edm19.png"
+    },
+    {
+      "id": "DA_Garen19_UniqueTrait",
+      "name": "合成器浪潮",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_garen19_uniquetrait.png"
+    },
+    {
+      "id": "DA_GlitterBomb19",
+      "name": "高能流行",
+      "levels": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "colors": [
+        1,
+        2,
+        2,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_glitterbomb19.png"
+    },
+    {
+      "id": "DA_Gwen19_UniqueTrait",
+      "name": "灵罗吉他",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_gwen19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Heartsteel19",
+      "name": "心之钢",
+      "levels": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "colors": [
+        1,
+        2,
+        2,
+        4
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_heartsteel19.png"
+    },
+    {
+      "id": "DA_Heavenscale19",
+      "name": "国风",
+      "levels": [
+        2,
+        3,
+        4
+      ],
+      "colors": [
+        1,
+        2,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_heavenscale19.png"
+    },
+    {
+      "id": "DA_Illbeats19",
+      "name": "大触打击乐",
+      "levels": [
+        2,
+        3,
+        4
+      ],
+      "colors": [
+        1,
+        2,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_illbeats19.png"
+    },
+    {
+      "id": "DA_IonicSpark19",
+      "name": "离子火花",
+      "levels": [
+        3,
+        5,
+        7,
+        10
+      ],
+      "colors": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_ionicspark19.png"
+    },
+    {
+      "id": "DA_Janna19_UniqueTrait",
+      "name": "乐风仙子",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_janna19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Jazz19",
+      "name": "爵士乐",
+      "levels": [
+        2,
+        3,
+        4
+      ],
+      "colors": [
+        1,
+        2,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_jazz19.png"
+    },
+    {
+      "id": "DA_KDA19",
+      "name": "K/DA",
+      "levels": [
+        3,
+        5,
+        7,
+        10,
+        13,
+        15,
+        21
+      ],
+      "colors": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        4
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_kda19.png"
+    },
+    {
+      "id": "DA_Malzahar19_UniqueTrait",
+      "name": "作曲家",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_malzahar19_uniquetrait.png"
+    },
+    {
+      "id": "DA_MissFortune19_UniqueTrait",
+      "name": "8比特音乐",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_missfortune19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Nidalee19_UniqueTrait",
+      "name": "马里亚奇",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_nidalee19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Nunu19_UniqueTrait",
+      "name": "迪斯科",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_nunu19_uniquetrait.png"
+    },
+    {
+      "id": "DA_OceanSong19",
+      "name": "海之歌",
+      "levels": [
+        3,
+        5,
+        7
+      ],
+      "colors": [
+        1,
+        2,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_oceansong19.png"
+    },
+    {
+      "id": "DA_Pentakill19",
+      "name": "五杀乐队",
+      "levels": [
+        3,
+        5,
+        7
+      ],
+      "colors": [
+        1,
+        2,
+        4
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_pentakill19.png"
+    },
+    {
+      "id": "DA_Rakan19_UniqueTrait",
+      "name": "幻翎BOYS",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_rakan19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Rell19_UniqueTrait",
+      "name": "节奏大师",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_rell19_uniquetrait.png"
+    },
+    {
+      "id": "DA_RnB19",
+      "name": "R&B",
+      "levels": [
+        1,
+        2
+      ],
+      "colors": [
+        1,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_rnb19.png"
+    },
+    {
+      "id": "DA_Seraphine19_IndieTrait",
+      "name": "独立音乐人",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_seraphine19_indietrait.png"
+    },
+    {
+      "id": "DA_Seraphine19_RisingStarTrait",
+      "name": "明日新星",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_seraphine19_risingstartrait.png"
+    },
+    {
+      "id": "DA_Seraphine19_SuperstarTrait",
+      "name": "超级巨星",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_seraphine19_superstartrait.png"
+    },
+    {
+      "id": "DA_Sona19_UniqueTrait",
+      "name": "音乐总监",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_sona19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Teemo19_UniqueTrait",
+      "name": "气氛大王",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_teemo19_uniquetrait.png"
+    },
+    {
+      "id": "DA_TrueDamage19",
+      "name": "真实伤害",
+      "levels": [
+        3,
+        5
+      ],
+      "colors": [
+        1,
+        4
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_truedamage19.png"
+    },
+    {
+      "id": "DA_TwistedFate19_UniqueTrait",
+      "name": "探戈",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_twistedfate19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Virtuosos19",
+      "name": "古典乐",
+      "levels": [
+        2,
+        4,
+        6
+      ],
+      "colors": [
+        1,
+        2,
+        3
+      ],
+      "unique": false,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_virtuosos19.png"
+    },
+    {
+      "id": "DA_Zeri19_UniqueTrait",
+      "name": "哥特",
+      "levels": [
+        1
+      ],
+      "colors": [
+        5
+      ],
+      "unique": true,
+      "icon": "https://game.gtimg.cn/images/lol/act/img/tft/origins/da_zeri19_uniquetrait.png"
+    }
+  ]
+}
